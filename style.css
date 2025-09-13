@@ -1,0 +1,25 @@
+.cpb-badge-wrapper {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 99;
+}
+.cpb-badge {
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+.sale-badge { background: #e74c3c; }
+.new-badge  { background: #27ae60; }
+.hot-badge  { background: #f39c12; }
+body.single-product .cpb-badge-wrapper {
+    top: 10px;
+    left: 10px;
+}
